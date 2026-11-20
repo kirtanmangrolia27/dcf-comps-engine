@@ -31,3 +31,6 @@ Outputs `output/<TICKER>_valuation.xlsx` (summary, 5 years of SEC history, assum
 - HD trades at a premium to peers (16.0x EBITDA vs 12.1x median). With 5%+ risk-free rates and history-based growth of ~1.5%, the DCF says the market is pricing in a recovery in growth and margins that the trailing numbers don't show yet. That gap is the interesting part, and the sensitivity table shows what WACC and growth would justify the price.
 
 Numbers change every run because price, rates and beta are live. Not investment advice.
+
+## Equity research note
+`python pitch.py --ticker HD` turns the valuation into a 2-page research note (`output/HD_equity_research.pdf`): rating, 12-month target (50% DCF + 50% peer-median EV/EBITDA), investment summary written from the numbers, 5-year financial summary from the 10-Ks, football field, and key risks. The rating rule is mechanical and stated in the note. For HD on 2026-11-19: **SELL, target $224 (−34%)**, because even the most generous DCF case ($311) sits below the $337 price.
